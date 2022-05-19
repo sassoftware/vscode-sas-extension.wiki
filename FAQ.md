@@ -25,3 +25,8 @@ You will likely need to import your Viya server certificate into your local cert
 ### What's the expected format of the token file?
 
 It expects a plain text file with any name and will read the whole content as access token.
+
+
+### I keep getting errors but I believe I've fixed it
+
+Please try click the `Close current session` button next to the `Run` button to reset your session. If it didn't help, try restart your VS Code.
