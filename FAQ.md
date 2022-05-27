@@ -12,7 +12,7 @@ SAS administrator can refers to this [documentation](https://go.documentation.sa
 
 ### It took so long to run at first time
 
-A new session must be created the first time you run SAS code, which can take 10 - 60 seconds, depending on the server connection. Subsequent runs within the session should be quicker.
+A new session must be created the first time you run SAS code. Connection time will vary depending on the server connection. Subsequent runs within the session should be quicker.
 
 
 ### I got `unable to verify the first certificate` error when run
@@ -27,6 +27,8 @@ You will likely need to import your Viya server certificate into your local cert
 It expects a plain text file with any name and will read the whole content as access token.
 
 
-### I keep getting errors but I believe I've fixed it
+### I keep getting errors when run but I believe I've fixed it
+
+Please specify the correct protocol. For example, if your Viya server is on https, make sure you included `https://` in your `Session: Host` setting.
 
 Please try click the `Close current session` button next to the `Run` button to reset your session. If it didn't help, try restart your VS Code.
