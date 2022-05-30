@@ -32,3 +32,8 @@ It expects a plain text file with any name and will read the whole content as ac
 Please specify the correct protocol. For example, if your Viya server is on https, make sure you included `https://` in your `Session: Host` setting.
 
 Please try click the `Close current session` button next to the `Run` button to reset your session. If it didn't help, try restart your VS Code.
+
+
+### Is there a way to assign a shortcut to run SAS code?
+
+To manage shortcuts in VS Code, Click the "Manage" button from the left bottom and select `Keyboard Shortcuts`. Type "run sas" or so to filter and you'll see `SAS Session: Run SAS code` command and you can define shortcuts to it.
