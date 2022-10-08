@@ -9,7 +9,7 @@ Select `File > Preferences > Color Theme` and select a SAS provided theme.
 
 ### Is there a way to assign a shortcut to run SAS code?
 
-To manage shortcuts in VS Code, Click the "Manage" button from the left bottom and select `Keyboard Shortcuts`. Type "run sas" or so to filter and you'll see `SAS Session: Run SAS code` command and you can define shortcuts to it.
+To manage shortcuts in VS Code, Click the "Manage" button from the left bottom and select `Keyboard Shortcuts`. Type "run sas" or so to filter and you'll see `SAS: Run SAS code` command and you can define shortcuts to it.
 
 
 ### Can I make F3 to automatically run only selected code (when there's a selection) or all code (when there's no selection)?
@@ -21,12 +21,12 @@ Here's an example in keybindings.json
 ```
 {
     "key": "f3",
-    "command": "SAS.session.run",
+    "command": "SAS.run",
     "when": "editorTextFocus && editorLangId == 'sas'"
 },
 {
     "key": "f3",
-    "command": "SAS.session.runSelected",
+    "command": "SAS.runSelected",
     "when": "editorHasSelection && editorTextFocus && !editorHasMultipleSelections && editorLangId == 'sas'"
 }
 ```
@@ -90,12 +90,12 @@ Please make sure your access token is not expired. And try restart your VS Code.
 
 ### I got `ECONNREFUSED` error
 
-Please specify the correct protocol. For example, if your Viya server is on https, make sure you included `https://` in your `Session: Host` setting.
+Please specify the correct protocol. For example, if your Viya server is on https, make sure you included `https://` in your `endpoint` setting.
 
 
 ### I got 404 error for "//compute"
 
-Please remove the "/" at the end of your `Session: Host` setting
+Please remove the "/" at the end of your `endpoint` setting
 
 
 ### I keep getting blank errors
