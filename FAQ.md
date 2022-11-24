@@ -58,12 +58,7 @@ A new session must be created the first time you run SAS code. Connection time w
 
 SAS administrator can refers to this [documentation](https://go.documentation.sas.com/doc/en/sasadmincdc/v_022/calauthmdl/n1iyx40th7exrqn1ej8t12gfhm88.htm#n0brttsp1nuzzkn1njvr535txk86) for how to generate client IDs.
 
-The client ID needs `password` grant type to be used with password authentication flow.
-
-
-### What's the expected format of the token file?
-
-It expects a plain text file with any name and will read the whole content as access token.
+The client ID needs `authorization_code` grant type. If you want it to automatically refresh access token, it also need `refresh_token` grant type.
 
 
 ### I got `unable to verify the first certificate` error when run
@@ -78,24 +73,9 @@ If it doesn't work, here's a workaround:
 2. Shut down all VS Code instances and restart to pick up the environment variable. If you're connecting to a remote workspace, please set the environment variable on the remote system and kill all vscode server processes (for example, run `ps -aux | grep vscode-server` on the remote Linux to see the processes).
 
 
-### I got `Invalid character in header` error
-
-Please make sure your token file doesn't contain line breaks or any extra characters not part of the access token itself.
-
-
-### I got `Full authentication is required` error
-
-Please make sure your access token is not expired. And try restart your VS Code.
-
-
-### I got `ECONNREFUSED` error
+### I got `Invalid endpoint` error
 
 Please specify the correct protocol. For example, if your Viya server is on https, make sure you included `https://` in your `endpoint` setting.
-
-
-### I got 404 error for "//compute"
-
-Please remove the "/" at the end of your `endpoint` setting
 
 
 ### I keep getting blank errors
