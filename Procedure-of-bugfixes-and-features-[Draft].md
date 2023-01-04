@@ -4,7 +4,7 @@ Here is the testing process proposal for this project (Code is merged in pull re
 ### Question: Since only code is pushed in "pull request", how to handle "issues" which is "verification-needed"? Will a "pull request" fix several "issues"? if so, whether developers should link the "issues" in a "pull request"?
 2. Developers change assignee to actual tester in the pull request when it is ready for test
 3. Testers start testing and add label "testing" in pull requests
-  * If the issues are fixed in topic branch code, testers remove "testing" and add "testing complete", and change assignee to developer. Go to step #4
+  * If the issues are fixed in topic branch code, testers approve the pull request. Testers remove "testing" and add "testing complete", and change assignee to developer. Go to step #4
   * If the issues are not fixed in topic branch code, testers remove “testing” label and change assignee to developer for investigation. Go to step #2
 4. Developers merge code to master branch and change assignee to tester
 5. Testers verify the pull request in master branch 
