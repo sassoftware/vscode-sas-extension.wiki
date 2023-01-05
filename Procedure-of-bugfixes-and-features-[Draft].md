@@ -10,3 +10,7 @@ Here is the testing process proposal for this project (Code is merged in pull re
 5. Testers verify the pull request in master branch 
   * If the issues are really fixed in master branch, testers add label "verified" in pull request and related issues.
   * If the issues still exist, testers update the pull request comments and enter a new issue to track these issues.
+
+### Question from Wei Wu: End users could see the issues were closed, but they could not know whether these issues were really fixed in the current published version or not. And they could not know when they can really get the fix. I think end users may be confused.
+Lihua Liu: Whether we can add version number in the fixed and closed issue to remind the end user which published version the issue is fixed in?
+
