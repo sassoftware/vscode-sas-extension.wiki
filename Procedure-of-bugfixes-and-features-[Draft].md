@@ -8,5 +8,5 @@ Here is the testing process proposal for this project (Code is merged in pull re
   * If the issues are not fixed in topic branch code, testers remove “testing” label and change assignee to developer for investigation. Go to step #2
 4. Developers merge code to master branch and change assignee to tester
 5. Testers verify the pull request in master branch 
-  * If the issues are really fixed in master branch, testers close the issues and pull requests, and add label "verified" in pull request and related issues.
-  * If the issues still exist, testers update the pull request comments and change assignee to developer for investigation. Go to step #2
+  * If the issues are really fixed in master branch, testers add label "verified" in pull request and related issues.
+  * If the issues still exist, testers update the pull request comments and enter a new issue to track these issues.
