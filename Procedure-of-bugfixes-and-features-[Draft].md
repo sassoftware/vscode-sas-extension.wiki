@@ -4,7 +4,7 @@ Here is the testing process proposal for this project (Code is merged in pull re
 2. Developers link issues which are to be fixed in the pull request,
 3. Developers change assignee to Lihua Liu and Sonny William in the pull request.
 4. Lihua and Sonny will decide which team works on the pull request testing and assign it to the correct tester
-5. Testers start testing. Testers remove label "verification-needed" and add label "testing" in pull request and related issues
+5. Testers start testing. Testers remove label "verification-needed" and add label "testing" in pull request
   * a. If the issues are fixed in topic branch code, testers approve the pull request. Testers remove label "testing" and add label "test complete", then change assignee to developer
   * b. If the issues are not fixed in topic branch code, testers add comments in the pull request. Testers wait for developer's investigation and retest updated topic branch build. Once all the issues are fixed in new topic branch build, testers approve the pull request. Testers remove label "testing" and add label "test complete", then change assignee to developer
 6. Developers merge code to master branch and change assignee to tester
