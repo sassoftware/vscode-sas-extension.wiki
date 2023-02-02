@@ -7,29 +7,9 @@
 Select `File > Preferences > Color Theme` and select a SAS provided theme.
 
 
-### Is there a way to assign a shortcut to run SAS code?
+### Is there a way to change the default shortcuts to run SAS code?
 
-To manage shortcuts in VS Code, Click the "Manage" button from the left bottom and select `Keyboard Shortcuts`. Type "run sas" or so to filter and you'll see `SAS: Run SAS code` command and you can define shortcuts to it.
-
-
-### Can I make F3 to automatically run only selected code (when there's a selection) or all code (when there's no selection)?
-
-User can assign a same shortcut to multiple commands with proper [when clauses](https://code.visualstudio.com/docs/getstarted/keybindings#_when-clause-contexts).
-
-Here's an example in keybindings.json
-
-```
-{
-    "key": "f3",
-    "command": "SAS.run",
-    "when": "editorTextFocus && editorLangId == 'sas'"
-},
-{
-    "key": "f3",
-    "command": "SAS.runSelected",
-    "when": "editorHasSelection && editorTextFocus && !editorHasMultipleSelections && editorLangId == 'sas'"
-}
-```
+To manage shortcuts in VS Code, Click the "Manage" button from the left bottom and select `Keyboard Shortcuts`. Type "run sas" or so to filter and you'll see `SAS: Run Selected or All SAS code` command and you can define shortcuts to it.
 
 
 ### The autocomplete pops up too aggressively
