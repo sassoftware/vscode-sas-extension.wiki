@@ -1,1 +1,1 @@
-[Procedure of bugfixes and features [Draft]](https://github.com/sassoftware/vscode-sas-extension/wiki/Procedure-of-bugfixes-and-features-%5BDraft%5D)
+[Procedure of bugfixes and features](https://github.com/sassoftware/vscode-sas-extension/wiki/Procedure-of-bugfixes-and-features)
