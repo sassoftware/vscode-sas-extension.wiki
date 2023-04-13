@@ -11,3 +11,4 @@ Here is the testing process proposal for this project (Code is merged in pull re
 7. Testers verify the pull request in master branch. If the issues are really fixed in master branch, testers remove label “test complete” and add label "verified" in pull request. If not, go back to step 5.b.
 
 Managers will add appropriate version's milestone on the issue and pull request. 
+Dev managers give signal when all code changes is finished in a release. Then testing teams work on final validation with the master branch to make sure all issues and PRs in this release work well. After that, the release will be released if no issue found in the final validation.
