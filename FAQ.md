@@ -6,6 +6,10 @@
 
 Select `File > Preferences > Color Theme` and select a SAS provided theme.
 
+### I don't see error/note colors on SAS log
+
+Select `File > Preferences > Color Theme` and select a SAS provided theme.
+
 
 ### Is there a way to change the default shortcuts to run SAS code?
 
@@ -43,19 +47,36 @@ The client ID needs `authorization_code` grant type. If you want it to automatic
 
 ### I got `unable to verify the first certificate` error when run
 
-You will likely need to import your Viya server certificate into your local certificate store, as below steps:
-1. [Obtain the root CA](https://go.documentation.sas.com/doc/en/sasadmincdc/v_026/calencryptmotion/n1xdqv1sezyrahn17erzcunxwix9.htm#n0309hwuyq56x2n17mkapfltqau6)
-2. Import it into your local store. The steps vary across Operating Systems. Here's an [instruction](https://go.documentation.sas.com/doc/en/sasadmincdc/v_026/calencryptmotion/n1xdqv1sezyrahn17erzcunxwix9.htm#p09ebu28fz7zpjn17r6jf6iwpyyw) for Windows.
-For Mac OS, use the Keychain Access application, and change the "When using this certificate" setting from "Use System Default" to "Always Trust".
+You'll have to manually trust your server's certificate, with below steps:
+1. Get your server's certificate file
+
+   1.1. Access your Viya endpoint with Google Chrome or Microsoft Edge
+
+   1.2. Click the "lock" icon on the left of the URL on the address bar. It will popup a panel.
+
+   1.3. Click "Connection is secure", then click "Certificate is valid". It will open Certificate Viewer.
+
+   1.4. Click "Details", then click "Export". Select "Base64-encoded ASCII, certificate chain" and save it to a file.
+
+2. For Mac OS, you can install the certificate file into your Keychain Access and trust the certificate. For other Operating Systems or if you don't want to add the certificate to your system, open VS Code Settings > SAS: User Provided Certificates. Add full path of the certificate file to it.
+
+3. Restart VS Code.
 
 If it doesn't work, here's a workaround:
-1. Set environment variable [NODE_TLS_REJECT_UNAUTHORIZED](https://nodejs.org/api/cli.html#node_tls_reject_unauthorizedvalue) to 0 (This will bypass the certificate check). Or set [NODE_EXTRA_CA_CERTS](https://nodejs.org/api/cli.html#node_extra_ca_certsfile) to include your certificate file.
+1. Set environment variable [NODE_TLS_REJECT_UNAUTHORIZED](https://nodejs.org/api/cli.html#node_tls_reject_unauthorizedvalue) to 0 (This will bypass the certificate check).
 2. Shut down all VS Code instances and restart to pick up the environment variable. If you're connecting to a remote workspace, please set the environment variable on the remote system and kill all vscode server processes (for example, run `ps -aux | grep vscode-server` on the remote Linux to see the processes).
 
 
 ### I got `Invalid endpoint` error
 
 Please specify the correct protocol. For example, if your Viya server is on https, make sure you included `https://` in your `endpoint` setting.
+
+
+### I got `Unable to parse decrypted password` error
+
+* For Windows, open `Control Panel\All Control Panel Items\Credential Manager`, click `Windows Credentials`, find items start with `vscodesas`, click `Remove`.
+
+* For Mac OS, open `Keychain Access`, select `login` keychain, select `Passwords`, find items start with `vscodesas`, open context menu and select `Delete`.
 
 
 ### I keep getting blank errors
