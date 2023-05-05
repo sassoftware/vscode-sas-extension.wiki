@@ -58,7 +58,7 @@ You'll have to manually trust your server's certificate, with below steps:
 
    1.4. Click "Details", then click "Export". Select "Base64-encoded ASCII, certificate chain" and save it to a file.
 
-2. For Mac OS, you can install the certificate file into your Keychain Access and trust the certificate. For other Operating Systems or if you don't want to add the certificate to your system, open VS Code Settings > SAS: User Provided Certificates. Add full path of the certificate file to it.
+2. For Mac OS, you can install the certificate file into your Keychain Access and trust the certificate. For other Operating Systems or if you don't want to add the certificate to your system, open VS Code Settings > `SAS: User Provided Certificates`. Add full path of the certificate file to it.
 
 3. Restart VS Code.
 
@@ -78,6 +78,7 @@ Please specify the correct protocol. For example, if your Viya server is on http
 
 * For Mac OS, open `Keychain Access`, select `login` keychain, select `Passwords`, find items start with `vscodesas`, open context menu and select `Delete`.
 
+Then restart VS Code
 
 ### I keep getting blank errors
 
