@@ -80,6 +80,10 @@ Please specify the correct protocol. For example, if your Viya server is on http
 
 Then restart VS Code
 
+### I got `See console log for more details` error. Where to see the console log?
+
+Click `Help > Toggle Developer Tools` from the top menu bar.
+
 ### I keep getting blank errors
 
 Please try restart your VS Code.
