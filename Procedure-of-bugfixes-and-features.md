@@ -18,3 +18,6 @@ Dev managers give signal when all code changes is finished in a release in Teams
 Testing teams work on final validation with the main branch to make sure all issues and PRs in this release work well. 
   > * a. If no issue found in the final validation, testers remove label "verified" and add label "ready for release" in PRs. If all PRs are ready for release, testrs confirm in Teams chat. Dev team delivers the release.
   > * b. If issue is found in the final validtion, testers give feedback in Teams chat and go back to 8.b.
+
+
+![workflow](https://github.com/sassoftware/vscode-sas-extension/assets/157342886/cd8b390c-189f-413e-9a4a-7252b98585a3)
