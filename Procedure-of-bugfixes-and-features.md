@@ -3,8 +3,8 @@ Here is the testing process proposal for this project (Code is merged in pull re
 1. Developers add label "doc needed" and document content in readme in pull request if it needs document changes.
 2. Developers add label "verification-needed" in the pull request which are ready for testing.
 3. Developers link issues which are to be fixed in the pull request.
-4. Developers change assignee to Bin Zhou in the pull request.
-5. Bin Zhou assigns it to the correct tester.
+4. Developers change assignee to Sonny Williams (SW1SAS) in the pull request.
+5. Sonny Williams assigns it to the correct tester.
 6. Developers or testers add acceptance criteria tests in the pull request and start testing. Testers remove label "verification-needed" and add label "testing" in the pull request. Testers make sure readme is changed if label "doc needed" exists in this PR.
   > * a. If the issues are fixed in topic branch code, testers approve the pull request. Testers remove label "testing" and add label "test complete", then change assignee to developer.
   > * b. If the issues are not fixed in topic branch code, testers add comments in the pull request. Testers wait for developer's investigation and retest updated topic branch build. Once all the issues are fixed in new topic branch build, testers approve the pull request. Testers remove label "testing" and add label "test complete", then change assignee to developer.
